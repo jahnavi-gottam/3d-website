@@ -1,0 +1,6 @@
+{
+  "name": "Vespera Residences",
+  "description": "Interactive 3D architectural showcase for Vespera Residences featuring twin waterfront towers, interactive floor selection, detailed apartment plans, 360-degree room tours, and private viewing bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
